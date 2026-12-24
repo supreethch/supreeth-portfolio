@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
+import { Hanken_Grotesk, Newsreader } from "next/font/google";
 import "./globals.css";
+
+const sans = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-sans" });
+const serif = Newsreader({ subsets: ["latin"], axes: ["opsz"], variable: "--font-serif" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://supreethchittaluri.vercel.app"),
@@ -8,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | Supreeth Chittaluri"
   },
   description:
-    "The portfolio of Supreeth Chittaluri, a University of Michigan computer science student building backend systems, full stack products, and applied tools.",
+    "Supreeth Chittaluri, computer science student at the University of Michigan.",
   keywords: [
     "Supreeth Chittaluri",
     "software engineer",
@@ -26,7 +30,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" className={`dark ${sans.variable} ${serif.variable}`}>
       <body>{children}</body>
     </html>
   );
