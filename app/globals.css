@@ -97,7 +97,7 @@ a:focus-visible {
 .intro img {
   width: 14rem;
   height: auto;
-  border-radius: 6px;
+  border-radius: 1.15rem;
 }
 
 .links {
@@ -220,7 +220,8 @@ span.meta {
 .about-photo {
   width: 100%;
   height: auto;
-  border-radius: 6px;
+  border: 1px solid var(--rule);
+  border-radius: 1.15rem;
 }
 
 .about-story figcaption {
